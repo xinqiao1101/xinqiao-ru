@@ -163,6 +163,14 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 .dtable{width:100%;border-collapse:collapse;margin-bottom:22px;font-size:14px}
 .dtable td{padding:10px 12px;border-bottom:1px solid var(--line)}
 .dtable td:first-child{width:36%;font-weight:700;color:var(--muted);background:#fafcfb}
+.fbadge{display:inline-flex;align-items:center;gap:6px;background:#eef6f2;border:1px solid #b8dac9;color:var(--pri-d);font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:99px;margin-bottom:10px}
+.fproof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.fproof-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 3px 12px rgba(20,50,40,.05)}
+.fproof-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.fproof-card p{padding:11px 14px;font-size:13px;font-weight:600;color:#2c3a35;text-align:center}
+.fproof-bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:14px 18px;margin-top:18px;font-size:13.5px;color:#33413c}
+.fproof-bar a{color:var(--acc);font-weight:700;text-decoration:underline}
+@media(max-width:780px){.fproof-grid{grid-template-columns:1fr}}
 
 /* RFQ Form */
 .rfq-box{background:linear-gradient(135deg,#fff8f3,#ffefe3);border:1px solid #ffd5b5;border-radius:14px;padding:30px 28px}
@@ -240,9 +248,10 @@ footer b{color:#fff}
     <div class="detail-grid" style="margin-top:18px">
       <div>
         <div class="gallery-main"><img id="mainPhoto" src="../assets/images/md_cartoon_kids_0.webp" alt="Милая детская переносная аптечка с защелками (5–10 л)"></div>
-        
+        <div class="thumbs"><img src="../assets/images/md_cartoon_kids_0.webp" alt="Милая детская переносная аптечка с защелками (5–10 л) 1" class="on" onclick="swapImg(this)"><img src="../assets/factory/taizhou-injection-molding-line-rattan-basket.webp" alt="Линия термопластавтоматов 220T с роботом" onclick="swapImg(this)"><img src="../assets/factory/export-container-loading-oem-storage-boxes.webp" alt="5-слойные экспортные короба и погрузка 40HQ" onclick="swapImg(this)"></div>
       </div>
       <div class="dinfo">
+        <div class="fbadge">🏭 Прямой завод в Тайчжоу · 20 000 м² · Свои пресс-формы · Видео-аудит</div>
         <h1>Милая детская переносная аптечка с защелками (5–10 л)</h1>
         <p class="dshort">Двойные боковые клипсы · Съемный лоток · Дизайн панда и зайка</p>
         <div class="pbox">
@@ -261,6 +270,23 @@ footer b{color:#fff}
           <a class="btn-wa" href="https://wa.me/8618989567890?text=Hello%20XINQIAO%20STORAGE%2C%20I%20want%20wholesale%20quote%20for%20XQ-MD06%20-%20%D0%9C%D0%B8%D0%BB%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0%20%D1%81%20%D0%B7%D0%B0%D1%89%D0%B5%D0%BB%D0%BA%D0%B0%D0%BC%D0%B8%20%285%E2%80%9310%20%D0%BB%29" target="_blank" rel="noopener">Написать в WhatsApp</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+<section class="sec sec-soft">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Напрямую с нашего завода литья пластмасс в Тайчжоу</h2>
+      <p>Мы не посредник — производство 20 000 м² и собственные пресс-формы в г. Тайчжоу (провинция Чжэцзян). Доступен видео-звонок из цеха по WhatsApp.</p>
+    </div>
+    <div class="fproof-grid">
+      <div class="fproof-card"><img src="../assets/factory/taizhou-injection-molding-line-rattan-basket.webp" alt="Линия термопластавтоматов 220T с роботом" loading="lazy"><p>Линия термопластавтоматов 220T с роботом</p></div>
+      <div class="fproof-card"><img src="../assets/factory/taizhou-plastic-storage-steel-mold-press.webp" alt="Собственные стальные пресс-формы ЧПУ" loading="lazy"><p>Собственные стальные пресс-формы ЧПУ</p></div>
+      <div class="fproof-card"><img src="../assets/factory/export-container-loading-oem-storage-boxes.webp" alt="5-слойные экспортные короба и погрузка 40HQ" loading="lazy"><p>5-слойные экспортные короба и погрузка 40HQ</p></div>
+    </div>
+    <div class="fproof-bar">
+      <span><b>XINQIAO Plastic Storage</b> · No. 1, Dujiacun Industrial Zone, Huangyan, Taizhou, China</span>
+      <a href="https://www.xinqiaostorage.com/about" target="_blank" rel="noopener">О заводе и контроле качества →</a>
     </div>
   </div>
 </section>
