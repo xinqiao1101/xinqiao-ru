@@ -52,20 +52,23 @@ a{text-decoration:none;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 
 /* Header */
-.topbar{background:var(--pri-d);color:#dce8e3;font-size:13px;padding:8px 0}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.langsw{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
-.langsw a{padding:3px 8px;border-radius:4px;background:rgba(255,255,255,.12);color:#fff;font-weight:600;font-size:12px;transition:.15s;white-space:nowrap}
-.langsw a.on,.langsw a:hover{background:var(--acc);color:#fff}
-
 .navbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
-.navbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.navbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:var(--acc);letter-spacing:.6px}
 .brand-mark{width:36px;height:36px;border-radius:8px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
-.navlinks{display:flex;gap:20px;align-items:center;font-size:15px;font-weight:600;color:#2c364c;flex-wrap:wrap}
+.navlinks{display:flex;gap:18px;align-items:center;font-size:15px;font-weight:600;color:#2c364c;flex-wrap:wrap}
 .navlinks a:hover,.navlinks a.on{color:var(--acc)}
 .nav-cta{background:var(--acc);color:#fff !important;padding:9px 18px;border-radius:6px;font-size:14px}
 .nav-cta:hover{background:#cf5a0f}
+.langdd{position:relative}
+.langdd summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border:1px solid #d8e0ec;border-radius:6px;background:#f7f9fc;color:#2c364c;font-size:13px;font-weight:600;user-select:none}
+.langdd summary::-webkit-details-marker{display:none}
+.langdd summary:hover{border-color:var(--acc);color:var(--acc)}
+.langdd[open] summary{border-color:var(--acc);color:var(--acc)}
+.langmenu{position:absolute;inset-inline-end:0;top:calc(100% + 6px);min-width:168px;max-height:320px;overflow-y:auto;background:#fff;border:1px solid #dce3ee;border-radius:10px;box-shadow:0 12px 28px rgba(18,32,74,.14);padding:6px;z-index:100;display:flex;flex-direction:column;gap:2px}
+.langmenu a{padding:7px 12px;border-radius:6px;font-size:13px;font-weight:600;color:#2c364c;white-space:nowrap}
+.langmenu a:hover{background:#f4f7fb;color:var(--acc)}
+.langmenu a.on{background:#fff3eb;color:var(--acc)}
 
 /* Hero */
 .hero{background:linear-gradient(135deg,#12204a 0%,#1f3673 100%);color:#fff;padding:54px 0 48px}
@@ -228,12 +231,6 @@ footer b{color:#fff}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <div class="wrap">
-    <span>Taizhou Huangyan Lindong Daily Necessities Co., Ltd. · 10+ YRS · WhatsApp: +86 189 8956 7890</span>
-    <div class="langsw"><a href="https://www.xinqiaostorage.com/wholesale/p/double-tier-pullout-egg-drawer">English</a><a href="https://www.xinqiaostorage.com/wholesale/ja/p/double-tier-pullout-egg-drawer">日本語</a><a href="https://www.xinqiaostorage.com/wholesale/ko/p/double-tier-pullout-egg-drawer">한국어</a><a href="https://www.xinqiaostorage.com/wholesale/ar/p/double-tier-pullout-egg-drawer">العربية</a><a href="https://www.xinqiaostorage.com/wholesale/th/p/double-tier-pullout-egg-drawer">ไทย</a><a href="https://www.xinqiaostorage.com/wholesale/es/p/double-tier-pullout-egg-drawer">Español</a><a href="https://www.xinqiaostorage.com/wholesale/pt/p/double-tier-pullout-egg-drawer">Português</a><a href="https://www.xinqiaostorage.com/wholesale/de/p/double-tier-pullout-egg-drawer">Deutsch</a><a href="https://www.xinqiaostorage.com/wholesale/fr/p/double-tier-pullout-egg-drawer">Français</a><a href="https://www.xinqiaostorage.com/wholesale/vi/p/double-tier-pullout-egg-drawer">Tiếng Việt</a><a href="https://www.xinqiaostorage.com/wholesale/id/p/double-tier-pullout-egg-drawer">Indonesia</a><a href="../p/double-tier-pullout-egg-drawer" class="on">Русский</a></div>
-  </div>
-</div>
 <header class="navbar">
   <div class="wrap">
     <a class="brand" href="../">
@@ -248,6 +245,10 @@ footer b{color:#fff}
       <a href="https://www.xinqiaostorage.com/about">About Us</a>
       <a href="https://www.xinqiaostorage.com/blog">Blog</a>
       <a class="nav-cta" href="#rfq">Запросить прайс</a>
+      <details class="langdd">
+        <summary>🌐 Русский ▾</summary>
+        <div class="langmenu"><a href="https://www.xinqiaostorage.com/wholesale/p/double-tier-pullout-egg-drawer">English</a><a href="https://www.xinqiaostorage.com/wholesale/ja/p/double-tier-pullout-egg-drawer">日本語</a><a href="https://www.xinqiaostorage.com/wholesale/ko/p/double-tier-pullout-egg-drawer">한국어</a><a href="https://www.xinqiaostorage.com/wholesale/ar/p/double-tier-pullout-egg-drawer">العربية</a><a href="https://www.xinqiaostorage.com/wholesale/th/p/double-tier-pullout-egg-drawer">ไทย</a><a href="https://www.xinqiaostorage.com/wholesale/es/p/double-tier-pullout-egg-drawer">Español</a><a href="https://www.xinqiaostorage.com/wholesale/pt/p/double-tier-pullout-egg-drawer">Português</a><a href="https://www.xinqiaostorage.com/wholesale/de/p/double-tier-pullout-egg-drawer">Deutsch</a><a href="https://www.xinqiaostorage.com/wholesale/fr/p/double-tier-pullout-egg-drawer">Français</a><a href="https://www.xinqiaostorage.com/wholesale/vi/p/double-tier-pullout-egg-drawer">Tiếng Việt</a><a href="https://www.xinqiaostorage.com/wholesale/id/p/double-tier-pullout-egg-drawer">Indonesia</a><a href="../p/double-tier-pullout-egg-drawer" class="on">Русский</a></div>
+      </details>
     </nav>
   </div>
 </header>
