@@ -33,10 +33,10 @@
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zovyk6iy1a");</script>
 <style>
 :root{
-  --pri:#2f6b57;
-  --pri-d:#214e3f;
-  --acc:#e86a17;
-  --soft:#f6f8f7;
+  --pri:#12204a;
+  --pri-d:#0c1736;
+  --acc:#f56c0e;
+  --soft:#f6f8fb;
   --dark:#1b2421;
   --muted:#5f6c67;
   --line:#e4eae7;
@@ -60,15 +60,15 @@ a{text-decoration:none;color:inherit}
 
 .navbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .navbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:var(--pri);letter-spacing:.4px}
-.brand-mark{width:36px;height:36px;border-radius:8px;background:var(--pri);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
-.navlinks{display:flex;gap:22px;align-items:center;font-size:15px;font-weight:600;color:#33413c;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:var(--acc);letter-spacing:.6px}
+.brand-mark{width:36px;height:36px;border-radius:8px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:15px;font-weight:600;color:#2c364c;flex-wrap:wrap}
 .navlinks a:hover,.navlinks a.on{color:var(--acc)}
 .nav-cta{background:var(--acc);color:#fff !important;padding:9px 18px;border-radius:6px;font-size:14px}
 .nav-cta:hover{background:#cf5a0f}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#1d4537 0%,#2f6b57 100%);color:#fff;padding:54px 0 48px}
+.hero{background:linear-gradient(135deg,#12204a 0%,#1f3673 100%);color:#fff;padding:54px 0 48px}
 .hero-badge{display:inline-block;background:rgba(255,255,255,.16);color:#eaf6f1;font-size:13px;font-weight:600;padding:6px 14px;border-radius:99px;margin-bottom:16px}
 .hero h1{font-size:36px;line-height:1.22;max-width:860px;margin-bottom:14px}
 .hero p.lead{font-size:17px;color:#d9ebe4;max-width:780px;margin-bottom:26px}
@@ -170,7 +170,18 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 .fproof-card p{padding:11px 14px;font-size:13px;font-weight:600;color:#2c3a35;text-align:center}
 .fproof-bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:14px 18px;margin-top:18px;font-size:13.5px;color:#33413c}
 .fproof-bar a{color:var(--acc);font-weight:700;text-decoration:underline}
+.grid6{background:#f8f9fb;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid6-in{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gitem{position:relative;background:#fff;box-shadow:0 2px 10px rgba(18,32,74,.06);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.gitem img{width:100%;height:180px;object-fit:cover}
+.gitem .glabel{position:absolute;inset-inline-end:12px;top:10px;background:var(--acc);color:#fff;font-size:15px;font-weight:700;padding:6px 14px;border-radius:4px}
+.gitem .gcap{padding:12px 14px;font-size:13px;color:#4a5568;background:#f2f4f8;border-top:2px solid var(--acc);text-align:center}
+.gitem .gcap b{display:block;font-size:15.5px;color:#12204a;margin-bottom:2px}
+.dgallery{max-width:920px;margin:0 auto}
+.dgallery-img{width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:18px;background:#fafafa}
+@media(max-width:920px){.grid6-in{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:780px){.fproof-grid{grid-template-columns:1fr}}
+@media(max-width:580px){.grid6-in{grid-template-columns:1fr}}
 
 /* RFQ Form */
 .rfq-box{background:linear-gradient(135deg,#fff8f3,#ffefe3);border:1px solid #ffd5b5;border-radius:14px;padding:30px 28px}
@@ -219,19 +230,24 @@ footer b{color:#fff}
 <body>
 <div class="topbar">
   <div class="wrap">
-    <span>XINQIAO STORAGE · 10+ YRS · WhatsApp: +86 189 8956 7890</span>
+    <span>Taizhou Huangyan Lindong Daily Necessities Co., Ltd. · 10+ YRS · WhatsApp: +86 189 8956 7890</span>
     <div class="langsw"><a href="https://www.xinqiaostorage.com/wholesale/">English</a><a href="https://www.xinqiaostorage.com/wholesale/ja/">日本語</a><a href="https://www.xinqiaostorage.com/wholesale/ko/">한국어</a><a href="https://www.xinqiaostorage.com/wholesale/ar/">العربية</a><a href="https://www.xinqiaostorage.com/wholesale/th/">ไทย</a><a href="https://www.xinqiaostorage.com/wholesale/es/">Español</a><a href="https://www.xinqiaostorage.com/wholesale/pt/">Português</a><a href="https://www.xinqiaostorage.com/wholesale/de/">Deutsch</a><a href="https://www.xinqiaostorage.com/wholesale/fr/">Français</a><a href="https://www.xinqiaostorage.com/wholesale/vi/">Tiếng Việt</a><a href="https://www.xinqiaostorage.com/wholesale/id/">Indonesia</a><a href="./" class="on">Русский</a></div>
   </div>
 </div>
 <header class="navbar">
   <div class="wrap">
-    <a class="brand" href="./">
+    <a class="brand" href="https://www.xinqiaostorage.com">
       <span class="brand-mark">XQ</span>
-      <span>XINQIAO STORAGE</span>
+      <span>XINQIAO</span>
     </a>
     <nav class="navlinks">
+      <a href="https://www.xinqiaostorage.com">Home</a>
+      <a href="https://www.xinqiaostorage.com/products">All Products</a>
+      <a href="https://www.xinqiaostorage.com/kitchen">Kitchen</a>
+      <a href="https://www.xinqiaostorage.com/storage">Storage</a>
       <a href="./" class="on">Главная</a>
-      <a href="c/rattan-bamboo-lid-storage-baskets">Пластиковые корзины под р…</a><a href="c/foldable-stackable-storage-bins-wheels">Складные пластиковые ящик…</a><a href="c/clear-magnetic-plastic-shoe-boxes">Прозрачные магнитные коро…</a>
+      <a href="https://www.xinqiaostorage.com/about">About Us</a>
+      <a href="https://www.xinqiaostorage.com/blog">Blog</a>
       <a class="nav-cta" href="#rfq">Запросить прайс</a>
     </nav>
   </div>
