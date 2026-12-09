@@ -182,9 +182,16 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 .gitem .gcap b{display:block;font-size:15.5px;color:#12204a;margin-bottom:2px}
 .dgallery{max-width:920px;margin:0 auto}
 .dgallery-img{width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:18px;background:#fafafa}
+.trade-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.trade-pill{background:#eef3fc;border:1px solid #cddaf4;color:#12204a;font-size:12px;font-weight:700;padding:3px 9px;border-radius:5px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tcard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:18px}
+.tcard h3{font-size:15px;color:#12204a;margin-bottom:6px}
+.tcard p{font-size:13px;color:var(--muted);line-height:1.55}
+@media(max-width:980px){.tgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:920px){.grid6-in{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:780px){.fproof-grid{grid-template-columns:1fr}}
-@media(max-width:580px){.grid6-in{grid-template-columns:1fr}}
+@media(max-width:580px){.grid6-in{grid-template-columns:1fr}.tgrid{grid-template-columns:1fr}}
 
 /* RFQ Form */
 .rfq-box{background:linear-gradient(135deg,#fff8f3,#ffefe3);border:1px solid #ffd5b5;border-radius:14px;padding:30px 28px}
@@ -271,6 +278,12 @@ footer b{color:#fff}
         <div class="pbox">
           <div class="fob">$2.8 - $4.8 <span style="font-size:13px;font-weight:500;color:#7a4b20">/ Ориентир FOB</span></div>
           <div class="moq">SKU: XQ-SB06 · Минимальная партия (MOQ): <b>20 pcs</b></div>
+          <div class="trade-pills">
+            <span class="trade-pill">FOB Ningbo / Shanghai</span>
+            <span class="trade-pill">CIF / EXW</span>
+            <span class="trade-pill">OEM &amp; ODM</span>
+            <span class="trade-pill">Mixed 20GP / 40HQ</span>
+          </div>
         </div>
         <table class="dtable">
           <tr><td>Материал</td><td>Extra-Thick Clear PET + PP (34×26×18cm)</td></tr>
@@ -320,6 +333,15 @@ footer b{color:#fff}
       <span><b>XINQIAO Plastic Storage</b> · No. 1, Dujiacun Industrial Zone, Huangyan, Taizhou, China</span>
       <a href="https://www.xinqiaostorage.com/about" target="_blank" rel="noopener">О заводе и контроле качества →</a>
     </div>
+  </div>
+</section>
+<section class="sec" id="trade-terms">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Условия оптовых поставок и экспорта (FOB / CIF / EXW)</h2>
+      <p>Прямой экспорт с завода в Тайчжоу для оптовиков, сетей, дистрибьюторов и продавцов Ozon/Wildberries.</p>
+    </div>
+    <div class="tgrid"><div class="tcard"><h3>FOB / CIF / EXW / Карго</h3><p>Отгрузка FOB Нинбо или Шанхай, CIF до порта назначения, EXW завод Тайчжоу или доставка карго до РФ и СНГ.</p></div><div class="tcard"><h3>OEM и ODM производство</h3><p>Подбор цвета по Pantone, печать логотипа, штрихкоды, цветные коробки и изготовление индивидуальных пресс-форм.</p></div><div class="tcard"><h3>Оплата и образцы</h3><p>Банковский перевод T/T (30% предоплата, 70% по копии B/L); образцы со склада отправляем за 3–5 дней.</p></div><div class="tcard"><h3>Сборные контейнеры и сроки</h3><p>Миксуйте разные модели в одном 20GP / 40HQ; складские позиции — 7–15 дней, OEM под заказ — 20–30 дней.</p></div></div>
   </div>
 </section>
 <script>
