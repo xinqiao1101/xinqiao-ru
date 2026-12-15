@@ -188,10 +188,17 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 .tcard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:18px}
 .tcard h3{font-size:15px;color:#12204a;margin-bottom:6px}
 .tcard p{font-size:13px;color:var(--muted);line-height:1.55}
-@media(max-width:980px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+/* OEM Custom Process */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.proc-step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.proc-num{width:34px;height:34px;border-radius:50%;background:var(--pri);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:15px}
+.proc-step h3{font-size:15px;color:#12204a;margin-bottom:6px}
+.proc-step p{font-size:13px;color:var(--muted);line-height:1.55}
+.proc-note{margin-top:16px;background:#fff7f1;border:1px dashed #ffb98a;border-radius:10px;padding:14px 18px;font-size:13.5px;color:#7a4b20;line-height:1.6}
+@media(max-width:980px){.tgrid{grid-template-columns:repeat(2,1fr)}.proc-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:920px){.grid6-in{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:780px){.fproof-grid{grid-template-columns:1fr}}
-@media(max-width:580px){.grid6-in{grid-template-columns:1fr}.tgrid{grid-template-columns:1fr}}
+@media(max-width:580px){.grid6-in{grid-template-columns:1fr}.tgrid{grid-template-columns:1fr}.proc-grid{grid-template-columns:1fr}}
 
 /* RFQ Form */
 .rfq-box{background:linear-gradient(135deg,#fff8f3,#ffefe3);border:1px solid #ffd5b5;border-radius:14px;padding:30px 28px}
@@ -317,6 +324,16 @@ footer b{color:#fff}
     <div class="dgallery">
       <img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d00.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 1"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d01.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 2"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d02.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 3"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d03.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 4"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d04.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 5"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d05.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 6"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d06.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 7"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d07.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 8"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d08.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 9"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d09.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 10"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d10.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 11"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d11.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 12"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d12.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 13"><img class="dgallery-img" loading="lazy" src="../assets/images/dr03_d13.webp" alt="Корзина-сушилка для посуды с откидной прозрачной крышкой и поддоном detail 14">
     </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Как проходит заказ по OEM</h2>
+      <p>Четыре простых шага от складского образца до серийной партии: свой бренд, цвета Pantone и индивидуальные пресс-формы.</p>
+    </div>
+    <div class="proc-grid"><div class="proc-step"><div class="proc-num">1</div><h3>1. Обзор складских образцов</h3><p>Смотрите модели и образцы по фото или вживую; выбираете базовую модель под ваш рынок.</p></div><div class="proc-step"><div class="proc-num">2</div><h3>2. Цвет Pantone и макет</h3><p>Присылаете номер цвета Pantone, макет логотипа/этикетки и требования к упаковке; готовим расчёт.</p></div><div class="proc-step"><div class="proc-num">3</div><h3>3. Согласование предсерийного образца</h3><p>Делаем предсерийный образец в вашем цвете и с вашим логотипом; вы утверждаете его до запуска партии.</p></div><div class="proc-step"><div class="proc-num">4</div><h3>4. Серийное производство и отгрузка</h3><p>После утверждения образца запускаем массовое производство, контроль качества и отгрузку по выбранным условиям.</p></div></div>
+    <div class="proc-note">Индивидуальная пресс-форма: если у вас новая или улучшенная конструкция, мы разработаем отдельную литьевую форму. Плата за образец/оснастку — 100 USD за цвет, невозвратная.</div>
   </div>
 </section>
 <section class="sec sec-soft" id="factory-proof">
