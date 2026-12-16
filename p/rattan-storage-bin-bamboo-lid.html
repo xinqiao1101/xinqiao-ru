@@ -153,8 +153,14 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 
 /* Product Detail */
 .detail-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
-.gallery-main{aspect-ratio:1/1;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fafafa;margin-bottom:12px}
+.gallery-main{aspect-ratio:1/1;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fafafa;margin-bottom:12px;position:relative;cursor:zoom-in}
+.gallery-main::after{content:"🔍 Tap to zoom";position:absolute;right:10px;bottom:10px;background:rgba(20,30,26,.72);color:#fff;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:99px;pointer-events:none}
 .gallery-main img{width:100%;height:100%;object-fit:contain}
+.dgallery-img{cursor:zoom-in}
+#imgLightbox{display:none;position:fixed;inset:0;z-index:999;background:rgba(10,16,14,.92);align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+#imgLightbox.open{display:flex}
+#imgLightbox img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+#imgLightbox .lb-close{position:fixed;top:16px;right:18px;width:40px;height:40px;border-radius:99px;border:none;background:rgba(255,255,255,.18);color:#fff;font-size:24px;line-height:1;cursor:pointer}
 .thumbs{display:flex;gap:10px;flex-wrap:wrap}
 .thumbs img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:2px solid var(--line);cursor:pointer}
 .thumbs img.on{border-color:var(--acc)}
@@ -241,6 +247,11 @@ footer b{color:#fff}
   .detail-grid{grid-template-columns:1fr}
   .rfq-form{grid-template-columns:1fr}
   .rfq-box{padding:22px 16px}
+  .navbar{padding:8px 0;gap:6px}
+  .navlinks{gap:8px;font-size:12.5px}
+  .nav-cta{padding:6px 11px;font-size:12.5px}
+  table.specs{min-width:0;font-size:13px}
+  table.specs th,table.specs td{padding:9px 8px;word-break:break-word}
 }
 </style>
 </head>
@@ -276,7 +287,7 @@ footer b{color:#fff}
     </div>
     <div class="detail-grid" style="margin-top:18px">
       <div>
-        <div class="gallery-main"><img id="mainPhoto" src="../assets/images/1069984446170_0.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой"></div>
+        <div class="gallery-main" onclick="openZoom(document.getElementById('mainPhoto').src)"><img id="mainPhoto" src="../assets/images/1069984446170_0.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой"></div>
         <div class="thumbs"><img src="../assets/images/1069984446170_0.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 1" class="on" onclick="swapImg(this)"><img src="../assets/images/1069984446170_1.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 2" onclick="swapImg(this)"><img src="../assets/images/rb01_dims_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 3" onclick="swapImg(this)"><img src="../assets/factory/taizhou-injection-molding-line-rattan-basket.webp" alt="Линия термопластавтоматов 220T с роботом" onclick="swapImg(this)"><img src="../assets/factory/export-container-loading-oem-storage-boxes.webp" alt="5-слойные экспортные короба и погрузка 40HQ" onclick="swapImg(this)"><img src="../assets/images/rb01_colors_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 4" onclick="swapImg(this)"><img src="../assets/images/1069984446170_2.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 5" onclick="swapImg(this)"><img src="../assets/images/1069984446170_3.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 6" onclick="swapImg(this)"><img src="../assets/images/1069984446170_4.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 7" onclick="swapImg(this)"><img src="../assets/images/1069984446170_5.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой 8" onclick="swapImg(this)"></div>
       </div>
       <div class="dinfo">
@@ -327,7 +338,7 @@ footer b{color:#fff}
       <p>Влагостойкий PP пластик · Натуральная бамбуковая крышка · Штабелируется · Гардеробная, ванная, детская комната, поставки для Ozon и Wildberries</p>
     </div>
     <div class="dgallery">
-      <img class="dgallery-img" loading="lazy" src="../assets/images/rb01_dims_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 1"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_colors_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 2"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_1.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 3"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_2.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 4"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_3.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 5"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_4.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 6"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_0.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 7"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_1.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 8"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_2.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 9"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_3.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 10"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_4.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 11"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_5.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 12">
+      <img class="dgallery-img" loading="lazy" src="../assets/images/rb01_dims_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 1" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_colors_en.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 2" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_1.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 3" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_2.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 4" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_3.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 5" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/rb01_scene_4.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 6" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_0.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 7" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_1.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 8" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_2.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 9" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_3.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 10" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_4.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 11" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/1069984446170_5.webp" alt="Пластиковая корзина под ротанг с бамбуковой крышкой detail 12" onclick="openZoom(this.src)">
     </div>
   </div>
 </section>
@@ -396,12 +407,22 @@ footer b{color:#fff}
     <div class="faqlist"><details class="faq" open><summary>What is the MOQ for XQ-RB01?</summary><p>Ready stock orders start from 10 pcs. Custom Pantone body color starts from 200 pcs. Logo and custom packaging MOQ are confirmed based on the selected process.</p></details><details class="faq"><summary>Can we customize color, logo, and Walmart/Amazon-style packaging?</summary><p>Yes. We support Pantone body colors (200 pcs MOQ), laser logo on the bamboo lid, barcode stickers, 4-piece sets, and retail/e-commerce packaging modeled on proven Walmart &amp; Amazon shipments.</p></details><details class="faq"><summary>How long does custom production take?</summary><p>Custom orders typically take about 15 days after pre-production sample, artwork, and deposit confirmation.</p></details><details class="faq"><summary>Do you offer both bamboo lid and plastic lid versions?</summary><p>Yes. Natural bamboo lid is our standard retail version, and we also offer a matching PP plastic lid as a lower-cost option for value retailers.</p></details><details class="faq"><summary>Can we mix sizes and other SKUs in one container?</summary><p>Yes. You can mix all 5 sizes of XQ-RB01 with any of our 130+ stocked storage designs in one 20GP or 40HQ container (FOB Ningbo / Shanghai, CIF, or EXW).</p></details><details class="faq"><summary>Is this made with your own molds? Can we inspect the factory?</summary><p>Yes. XQ-RB01 is produced with our own molds and injection machines in Taizhou, Zhejiang. Live WhatsApp video factory walkthroughs are available on request.</p></details></div>
   </div>
 </section>
+<div id="imgLightbox" onclick="closeZoom()"><button class="lb-close" aria-label="Close" onclick="closeZoom()">&times;</button><img id="lbImg" src="" alt=""></div>
 <script>
 function swapImg(el){
   document.getElementById('mainPhoto').src=el.src;
   el.parentNode.querySelectorAll('img').forEach(function(i){i.classList.remove('on')});
   el.classList.add('on');
 }
+function openZoom(src){
+  var lb=document.getElementById('imgLightbox');
+  document.getElementById('lbImg').src=src;
+  lb.classList.add('open');
+}
+function closeZoom(){
+  document.getElementById('imgLightbox').classList.remove('open');
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeZoom();});
 </script>
 
 <section class="sec" id="rfq">

@@ -153,8 +153,14 @@ details.faq p{margin-top:10px;font-size:14.5px;color:#4a5853;padding-top:10px;bo
 
 /* Product Detail */
 .detail-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
-.gallery-main{aspect-ratio:1/1;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fafafa;margin-bottom:12px}
+.gallery-main{aspect-ratio:1/1;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fafafa;margin-bottom:12px;position:relative;cursor:zoom-in}
+.gallery-main::after{content:"🔍 Tap to zoom";position:absolute;right:10px;bottom:10px;background:rgba(20,30,26,.72);color:#fff;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:99px;pointer-events:none}
 .gallery-main img{width:100%;height:100%;object-fit:contain}
+.dgallery-img{cursor:zoom-in}
+#imgLightbox{display:none;position:fixed;inset:0;z-index:999;background:rgba(10,16,14,.92);align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+#imgLightbox.open{display:flex}
+#imgLightbox img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+#imgLightbox .lb-close{position:fixed;top:16px;right:18px;width:40px;height:40px;border-radius:99px;border:none;background:rgba(255,255,255,.18);color:#fff;font-size:24px;line-height:1;cursor:pointer}
 .thumbs{display:flex;gap:10px;flex-wrap:wrap}
 .thumbs img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:2px solid var(--line);cursor:pointer}
 .thumbs img.on{border-color:var(--acc)}
@@ -241,6 +247,11 @@ footer b{color:#fff}
   .detail-grid{grid-template-columns:1fr}
   .rfq-form{grid-template-columns:1fr}
   .rfq-box{padding:22px 16px}
+  .navbar{padding:8px 0;gap:6px}
+  .navlinks{gap:8px;font-size:12.5px}
+  .nav-cta{padding:6px 11px;font-size:12.5px}
+  table.specs{min-width:0;font-size:13px}
+  table.specs th,table.specs td{padding:9px 8px;word-break:break-word}
 }
 </style>
 </head>
@@ -276,7 +287,7 @@ footer b{color:#fff}
     </div>
     <div class="detail-grid" style="margin-top:18px">
       <div>
-        <div class="gallery-main"><img id="mainPhoto" src="../assets/images/fb_slim_45_0.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами"></div>
+        <div class="gallery-main" onclick="openZoom(document.getElementById('mainPhoto').src)"><img id="mainPhoto" src="../assets/images/fb_slim_45_0.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами"></div>
         <div class="thumbs"><img src="../assets/images/fb_slim_45_0.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами 1" class="on" onclick="swapImg(this)"><img src="../assets/images/fb_slim_45_1.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами 2" onclick="swapImg(this)"><img src="../assets/factory/taizhou-injection-molding-line-rattan-basket.webp" alt="Линия термопластавтоматов 220T с роботом" onclick="swapImg(this)"><img src="../assets/factory/export-container-loading-oem-storage-boxes.webp" alt="5-слойные экспортные короба и погрузка 40HQ" onclick="swapImg(this)"></div>
       </div>
       <div class="dinfo">
@@ -325,7 +336,7 @@ footer b{color:#fff}
       <p>Компактная ширина 45 см · Складывается плоско · Магнитные тонированные дверцы · Небольшие квартиры, узкие ниши, шкафы, одежда и снеки</p>
     </div>
     <div class="dgallery">
-      <img class="dgallery-img" loading="lazy" src="../assets/images/fb_slim_45_0.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами detail 1"><img class="dgallery-img" loading="lazy" src="../assets/images/fb_slim_45_1.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами detail 2">
+      <img class="dgallery-img" loading="lazy" src="../assets/images/fb_slim_45_0.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами detail 1" onclick="openZoom(this.src)"><img class="dgallery-img" loading="lazy" src="../assets/images/fb_slim_45_1.webp" alt="Компактный складной шкаф-контейнер 45 см с прозрачными дверцами detail 2" onclick="openZoom(this.src)">
     </div>
   </div>
 </section>
@@ -394,12 +405,22 @@ footer b{color:#fff}
     <div class="faqlist"><details class="faq" open><summary>What is the MOQ and can I mix different models?</summary><p>Ready stock starts from 10 pcs. You can freely mix this SKU with other stocked storage products in one 20GP or 40HQ container.</p></details><details class="faq"><summary>Do you support custom color, logo, and retail packaging?</summary><p>Yes. We provide Pantone color matching, custom logo printing/stickers, barcode labels, and retail/e-commerce packaging on request.</p></details><details class="faq"><summary>How fast is sample and bulk delivery?</summary><p>Stock orders ship in 7–15 days from Ningbo/Shanghai port. Custom OEM orders typically take 15–20 days after sample confirmation.</p></details><details class="faq"><summary>Can we verify your factory before ordering?</summary><p>Yes. We are a direct plastic storage factory in Taizhou, Zhejiang and welcome live WhatsApp video factory walkthroughs anytime.</p></details></div>
   </div>
 </section>
+<div id="imgLightbox" onclick="closeZoom()"><button class="lb-close" aria-label="Close" onclick="closeZoom()">&times;</button><img id="lbImg" src="" alt=""></div>
 <script>
 function swapImg(el){
   document.getElementById('mainPhoto').src=el.src;
   el.parentNode.querySelectorAll('img').forEach(function(i){i.classList.remove('on')});
   el.classList.add('on');
 }
+function openZoom(src){
+  var lb=document.getElementById('imgLightbox');
+  document.getElementById('lbImg').src=src;
+  lb.classList.add('open');
+}
+function closeZoom(){
+  document.getElementById('imgLightbox').classList.remove('open');
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeZoom();});
 </script>
 
 <section class="sec" id="rfq">
